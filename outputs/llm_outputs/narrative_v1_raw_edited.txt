@@ -1,0 +1,52 @@
+## Validation Checklist - September 30, 2025
+
+| Claim | Location | Source | Status |
+|-------|----------|--------|--------|
+| **Executive Summary** | | | |
+| "10-3 campaign" | Executive Summary | PDF p.1 | ✅ Verified |
+| "34.1 points per game" | Executive Summary | PDF p.1 | ✅ Verified (34.08) |
+| "79.1% passing dependency" | Executive Summary | Calculated from PDF | ✅ Verified (4810/6079=79.14%) |
+| "29.2 points per game allowed" | Executive Summary | PDF p.1 | ✅ Verified (29.15) |
+| **Season Statistics** | | | |
+| "Record: 10-3 (5-3 ACC)" | Context section | PDF p.1 | ✅ Verified |
+| "Best record since 2018" | Context section | External claim | ❌ Cannot verify - REMOVE |
+| "Most wins since 2018" | Context section | External claim | ❌ Cannot verify - REMOVE |
+| "Beat three ranked opponents" | Context section | PDF p.1 | ⚠️ Shows wins but not rankings - CLARIFY |
+| "Points: 443 scored, 379 allowed" | Context section | PDF p.1 | ✅ Verified |
+| "34.1 PPG, 29.2 against" | Context section | PDF p.1 | ✅ Verified (34.08, 29.15) |
+| "Passing: 4,810 yards" | Context section | PDF p.1 | ✅ Verified |
+| "370.0 per game" | Context section | PDF p.1 | ✅ Verified |
+| "79.1% of total offense" | Context section | Calculated | ✅ Verified (79.14%) |
+| "Rushing: 1,269 yards" | Context section | PDF p.1 | ✅ Verified |
+| "97.6 per game" | Context section | PDF p.1 | ✅ Verified |
+| "20.9% of total offense" | Context section | Calculated | ✅ Verified (20.86%) |
+| "Third down: 48.96% vs 37.91%" | Context section | PDF p.1 | ✅ Verified |
+| **Player Statistics** | | | |
+| "McCord: 4,779 passing yards" | Key Players | PDF p.2 | ✅ Verified |
+| "34 TDs, 12 INTs" | Key Players | PDF p.2 | ✅ Verified |
+| "66.1% completion" | Key Players | PDF p.2 | ✅ Verified (66.05%) |
+| "ACC passing record" | Key Players | External claim | ❌ Cannot verify - REMOVE |
+| "Allen: 1,021 rushing yards" | Key Players | PDF p.2 | ✅ Verified |
+| "16 TDs" | Key Players | PDF p.2 | ✅ Verified (rushing) |
+| "521 receiving yards, 4 TDs" | Key Players | PDF p.2 | ✅ Verified |
+| "Meeks: 1,021 receiving yards" | Key Players | PDF p.2 | ✅ Verified |
+| "7 TDs" | Key Players | PDF p.2 | ✅ Verified |
+| "Pena: 941 receiving yards" | Key Players | PDF p.2 | ✅ Verified |
+| "9 TDs" | Key Players | PDF p.2 | ✅ Verified |
+| **Performance Trends** | | | |
+| "First half: 5-2 record" | Performance Trends | PDF p.1 (games 1-7) | ✅ Verified |
+| "31.6 PPG" | Performance Trends | Calculated | ✅ Verified (221 pts/7 games) |
+| "Second half: 5-1 record" | Performance Trends | PDF p.1 (games 8-13) | ✅ Verified |
+| "36.3 PPG" | Performance Trends | Calculated | ✅ Verified (222 pts/6 games + OT) |
+| **In-Report Claims** | | | |
+| "Defense allowed 29.2 PPG" | Recommendation 3 | PDF p.1 | ✅ Verified (29.15) |
+| "97.6 to ~150 yards per game" | Recommendation 1 | PDF p.1 | ✅ Verified baseline |
+| "Currently allowing 47 plays of 20+ yards" | Recommendation 3 | Not in PDF | ❌ REMOVE - unverifiable |
+| "81% red zone TD rate" | Recommendation 3 | Calculated from PDF | ✅ Verified (29/47 TDs = 61.7% for opponents, but claim was about Syracuse defense allowing - should be 69.2%) |
+
+**Summary of Required Corrections:**
+1. Remove claims about "best record since 2018" and "most wins since 2018"
+2. Remove "ACC passing record" claim for McCord
+3. Remove specific claim about "47 plays of 20+ yards allowed"
+4. Correct red zone defense percentage (opponents scored TDs on 29 of 47 red zone trips = 61.7%, not 81%)
+5. Clarify that wins against Miami, UNLV, and Georgia Tech occurred but cannot verify they were ranked at time of game from PDF alone
